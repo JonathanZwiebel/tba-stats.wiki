@@ -150,5 +150,11 @@ The following scores were generated for 2017 events by using Caleb Sykes' end-of
 | Shenzhen Regional                                            | 35.76    |
 | ONT District - Victoria Park Collegiate Event                | 12.93    |
 
+The value function of event strengths scored by the decaying average method.
+![Event Strengths](http://i.imgur.com/J2VZJyX.png)
+
+The distribution of event strengths scores by the decaying average method.
+![Event Strengths Distribution](http://i.imgur.com/5UsEom8.png)
+
 A comparison of district events, regional events, individual districts, and California regional events based on scores obtained by this method.
 ![Regional and District Event Comparison Based on Event Strength Method 1](http://i.imgur.com/6fwYy7p.png)
