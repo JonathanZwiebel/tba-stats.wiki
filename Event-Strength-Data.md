@@ -1,0 +1,1 @@
+![Regional and District Event Comparison Based on Event Strength Method 1](http://i.imgur.com/6fwYy7p.png)
